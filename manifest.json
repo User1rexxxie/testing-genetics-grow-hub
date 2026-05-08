@@ -1,0 +1,9 @@
+{
+  "name": "Testing Genetics Grow Hub",
+  "short_name": "Grow Hub",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#04101f",
+  "theme_color": "#04101f",
+  "icons": []
+}
